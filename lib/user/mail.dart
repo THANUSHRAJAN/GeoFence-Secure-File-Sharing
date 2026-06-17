@@ -89,8 +89,8 @@ class _MailState extends State<Mail> {
 
     setState(() => isSending = true);
 
-    String username = 'javaa3775@gmail.com';
-    String password = 'ujkn gvig seio ftzq';
+    String username = '';
+    String password = '';
 
     final smtpServer = gmail(username, password);
 
