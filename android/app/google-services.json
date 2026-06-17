@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "479664068482",
+    "project_id": "geoencoding-8c78c",
+    "storage_bucket": "geoencoding-8c78c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479664068482:android:566b652d07b29d4883e19b",
+        "android_client_info": {
+          "package_name": "com.example.timeencoded"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCV3SCa5Lid-K7Bye9d0P-n3YXLGiCH_Mk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
